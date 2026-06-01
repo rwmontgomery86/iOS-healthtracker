@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig and fill in values from the web app's .env.local.
+// Keep https:/$()/ so Xcode does not treat // as the start of a comment.
+
+SUPABASE_URL = https:/$()/YOUR-PROJECT.supabase.co
+SUPABASE_KEY = YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
+DAILYBRIEF_USER_ID = 00000000-0000-4000-8000-000000000001

@@ -1,0 +1,613 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DB1000000000000000000001 /* DailyBriefApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000001 /* DailyBriefApp.swift */; };
+		DB1000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000002 /* AppModel.swift */; };
+		DB1000000000000000000003 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000003 /* RootView.swift */; };
+		DB1000000000000000000005 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000005 /* AppConfiguration.swift */; };
+		DB1000000000000000000006 /* DailyCheckInRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000006 /* DailyCheckInRepository.swift */; };
+		DB1000000000000000000007 /* DailyCheckInRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000007 /* DailyCheckInRow.swift */; };
+		DB1000000000000000000008 /* DailyBriefTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000008 /* DailyBriefTheme.swift */; };
+		DB1000000000000000000009 /* DateISO.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000009 /* DateISO.swift */; };
+		DB1000000000000000000010 /* DailyCheckIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000010 /* DailyCheckIn.swift */; };
+		DB1000000000000000000011 /* HealthSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000011 /* HealthSettings.swift */; };
+		DB1000000000000000000012 /* HealthScoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000012 /* HealthScoring.swift */; };
+		DB1000000000000000000013 /* CheckInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000013 /* CheckInView.swift */; };
+		DB1000000000000000000014 /* CheckInViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000014 /* CheckInViewModel.swift */; };
+		DB1000000000000000000015 /* CheckInControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000015 /* CheckInControls.swift */; };
+		DB1000000000000000000016 /* ScoreHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000016 /* ScoreHeaderView.swift */; };
+		DB1000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000017 /* Assets.xcassets */; };
+		DB1000000000000000000018 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = DB9000000000000000000002 /* Supabase */; };
+		DB1000000000000000000019 /* HealthScoringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000019 /* HealthScoringTests.swift */; };
+		DB1000000000000000000020 /* DailyCheckInRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2000000000000000000020 /* DailyCheckInRowTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DB3000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB0000000000000000000002;
+			remoteInfo = DailyBrief;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DB2000000000000000000001 /* DailyBriefApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBriefApp.swift; sourceTree = "<group>"; };
+		DB2000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		DB2000000000000000000003 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DB2000000000000000000005 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		DB2000000000000000000006 /* DailyCheckInRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckInRepository.swift; sourceTree = "<group>"; };
+		DB2000000000000000000007 /* DailyCheckInRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckInRow.swift; sourceTree = "<group>"; };
+		DB2000000000000000000008 /* DailyBriefTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBriefTheme.swift; sourceTree = "<group>"; };
+		DB2000000000000000000009 /* DateISO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateISO.swift; sourceTree = "<group>"; };
+		DB2000000000000000000010 /* DailyCheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckIn.swift; sourceTree = "<group>"; };
+		DB2000000000000000000011 /* HealthSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSettings.swift; sourceTree = "<group>"; };
+		DB2000000000000000000012 /* HealthScoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthScoring.swift; sourceTree = "<group>"; };
+		DB2000000000000000000013 /* CheckInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInView.swift; sourceTree = "<group>"; };
+		DB2000000000000000000014 /* CheckInViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInViewModel.swift; sourceTree = "<group>"; };
+		DB2000000000000000000015 /* CheckInControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInControls.swift; sourceTree = "<group>"; };
+		DB2000000000000000000016 /* ScoreHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreHeaderView.swift; sourceTree = "<group>"; };
+		DB2000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DB2000000000000000000018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DB2000000000000000000019 /* HealthScoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthScoringTests.swift; sourceTree = "<group>"; };
+		DB2000000000000000000020 /* DailyCheckInRowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckInRowTests.swift; sourceTree = "<group>"; };
+		DB2000000000000000000021 /* DailyBrief.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DailyBrief.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB2000000000000000000022 /* DailyBriefTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DailyBriefTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB2000000000000000000023 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		DB2000000000000000000024 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		DB2000000000000000000025 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		DB2000000000000000000026 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		DB2000000000000000000027 /* Local.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig; sourceTree = "<group>"; };
+		DB2000000000000000000028 /* SupabaseContract.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SupabaseContract.md; sourceTree = "<group>"; };
+		DB2000000000000000000029 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DB4000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB1000000000000000000018 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DB5000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DB5000000000000000000002 /* DailyBrief */,
+				DB5000000000000000000010 /* DailyBriefTests */,
+				DB5000000000000000000011 /* Config */,
+				DB5000000000000000000012 /* Docs */,
+				DB2000000000000000000029 /* README.md */,
+				DB5000000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000002 /* DailyBrief */ = {
+			isa = PBXGroup;
+			children = (
+				DB5000000000000000000003 /* App */,
+				DB5000000000000000000005 /* Data */,
+				DB5000000000000000000006 /* Design */,
+				DB5000000000000000000007 /* Domain */,
+				DB5000000000000000000008 /* Features */,
+				DB2000000000000000000017 /* Assets.xcassets */,
+				DB2000000000000000000018 /* Info.plist */,
+			);
+			path = DailyBrief;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000001 /* DailyBriefApp.swift */,
+				DB2000000000000000000002 /* AppModel.swift */,
+				DB2000000000000000000003 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000005 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000005 /* AppConfiguration.swift */,
+				DB2000000000000000000006 /* DailyCheckInRepository.swift */,
+				DB2000000000000000000007 /* DailyCheckInRow.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000006 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000008 /* DailyBriefTheme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000007 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000009 /* DateISO.swift */,
+				DB2000000000000000000010 /* DailyCheckIn.swift */,
+				DB2000000000000000000011 /* HealthSettings.swift */,
+				DB2000000000000000000012 /* HealthScoring.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000008 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				DB5000000000000000000009 /* CheckIn */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000009 /* CheckIn */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000013 /* CheckInView.swift */,
+				DB2000000000000000000014 /* CheckInViewModel.swift */,
+				DB2000000000000000000015 /* CheckInControls.swift */,
+				DB2000000000000000000016 /* ScoreHeaderView.swift */,
+			);
+			path = CheckIn;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000010 /* DailyBriefTests */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000019 /* HealthScoringTests.swift */,
+				DB2000000000000000000020 /* DailyCheckInRowTests.swift */,
+			);
+			path = DailyBriefTests;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000011 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000023 /* Debug.xcconfig */,
+				DB2000000000000000000024 /* Release.xcconfig */,
+				DB2000000000000000000025 /* Shared.xcconfig */,
+				DB2000000000000000000026 /* Local.xcconfig.example */,
+				DB2000000000000000000027 /* Local.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000012 /* Docs */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000028 /* SupabaseContract.md */,
+			);
+			path = Docs;
+			sourceTree = "<group>";
+		};
+		DB5000000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB2000000000000000000021 /* DailyBrief.app */,
+				DB2000000000000000000022 /* DailyBriefTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DB0000000000000000000002 /* DailyBrief */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB8000000000000000000002 /* Build configuration list for PBXNativeTarget "DailyBrief" */;
+			buildPhases = (
+				DB7000000000000000000001 /* Sources */,
+				DB4000000000000000000001 /* Frameworks */,
+				DB7000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DailyBrief;
+			packageProductDependencies = (
+				DB9000000000000000000002 /* Supabase */,
+			);
+			productName = DailyBrief;
+			productReference = DB2000000000000000000021 /* DailyBrief.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB0000000000000000000003 /* DailyBriefTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB8000000000000000000003 /* Build configuration list for PBXNativeTarget "DailyBriefTests" */;
+			buildPhases = (
+				DB7000000000000000000003 /* Sources */,
+				DB4000000000000000000002 /* Frameworks */,
+				DB7000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB3000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = DailyBriefTests;
+			productName = DailyBriefTests;
+			productReference = DB2000000000000000000022 /* DailyBriefTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					DB0000000000000000000002 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DB0000000000000000000003 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = DB0000000000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = DB8000000000000000000001 /* Build configuration list for PBXProject "DailyBrief" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DB5000000000000000000001;
+			packageReferences = (
+				DB9000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = DB5000000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DB0000000000000000000002 /* DailyBrief */,
+				DB0000000000000000000003 /* DailyBriefTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DB7000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB1000000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB7000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DB7000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB1000000000000000000001 /* DailyBriefApp.swift in Sources */,
+				DB1000000000000000000002 /* AppModel.swift in Sources */,
+				DB1000000000000000000003 /* RootView.swift in Sources */,
+				DB1000000000000000000005 /* AppConfiguration.swift in Sources */,
+				DB1000000000000000000006 /* DailyCheckInRepository.swift in Sources */,
+				DB1000000000000000000007 /* DailyCheckInRow.swift in Sources */,
+				DB1000000000000000000008 /* DailyBriefTheme.swift in Sources */,
+				DB1000000000000000000009 /* DateISO.swift in Sources */,
+				DB1000000000000000000010 /* DailyCheckIn.swift in Sources */,
+				DB1000000000000000000011 /* HealthSettings.swift in Sources */,
+				DB1000000000000000000012 /* HealthScoring.swift in Sources */,
+				DB1000000000000000000013 /* CheckInView.swift in Sources */,
+				DB1000000000000000000014 /* CheckInViewModel.swift in Sources */,
+				DB1000000000000000000015 /* CheckInControls.swift in Sources */,
+				DB1000000000000000000016 /* ScoreHeaderView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB7000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB1000000000000000000019 /* HealthScoringTests.swift in Sources */,
+				DB1000000000000000000020 /* DailyCheckInRowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DB3000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB0000000000000000000002 /* DailyBrief */;
+			targetProxy = DB3000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DB6000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DB6000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DB6000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB2000000000000000000023 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 28V3NG52GP;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DailyBrief/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DB6000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB2000000000000000000024 /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 28V3NG52GP;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DailyBrief/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DB6000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB2000000000000000000023 /* Debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rossmontgomery.dailybrief.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyBrief.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBrief";
+			};
+			name = Debug;
+		};
+		DB6000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB2000000000000000000024 /* Release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rossmontgomery.dailybrief.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyBrief.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBrief";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DB8000000000000000000001 /* Build configuration list for PBXProject "DailyBrief" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB6000000000000000000001 /* Debug */,
+				DB6000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB8000000000000000000002 /* Build configuration list for PBXNativeTarget "DailyBrief" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB6000000000000000000003 /* Debug */,
+				DB6000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB8000000000000000000003 /* Build configuration list for PBXNativeTarget "DailyBriefTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB6000000000000000000005 /* Debug */,
+				DB6000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DB9000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DB9000000000000000000002 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DB9000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DB0000000000000000000001 /* Project object */;
+}
